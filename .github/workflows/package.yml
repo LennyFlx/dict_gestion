@@ -1,0 +1,49 @@
+name: Package DICT Gestion
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build plugin ZIP
+        id: build
+        run: python3 scripts/package_plugin.py
+      - name: Upload ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: dict_gestion_${{ steps.build.outputs.version }}
+          path: ${{ steps.build.outputs.archive }}
+          if-no-files-found: error
+          retention-days: 14
+    outputs:
+      version: ${{ steps.build.outputs.version }}
+
+  release:
+    if: github.ref_type == 'tag' && github.event_name == 'push'
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dict_gestion_${{ needs.package.outputs.version }}
+          path: dist
+      - name: Create draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+          VERSION: ${{ needs.package.outputs.version }}
+        run: |
+          gh release create "$TAG" "dist/dict_gestion_${VERSION}.zip" \
+            --verify-tag --draft --title "DICT Gestion $TAG" --generate-notes
