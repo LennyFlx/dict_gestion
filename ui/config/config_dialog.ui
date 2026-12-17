@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+    <class>ConfigDialog</class>
+    <widget class="QDialog" name="ConfigDialog">
+        <property name="windowTitle">
+            <string>Configuration de DICT Gestion</string>
+        </property>
+        <property name="minimumSize">
+            <size>
+                <width>760</width>
+                <height>520</height>
+            </size>
+        </property>
+        <layout class="QVBoxLayout" name="mainLayout">
+            <property name="spacing">
+                <number>12</number>
+            </property>
+            <property name="leftMargin">
+                <number>16</number>
+            </property>
+            <property name="topMargin">
+                <number>16</number>
+            </property>
+            <property name="rightMargin">
+                <number>16</number>
+            </property>
+            <property name="bottomMargin">
+                <number>12</number>
+            </property>
+            <item>
+                <layout class="QHBoxLayout" name="titleLayout">
+                    <property name="spacing">
+                        <number>12</number>
+                    </property>
+                    <item>
+                        <widget class="QLabel" name="logoLabel"/>
+                    </item>
+                    <item>
+                        <widget class="QLabel" name="titleLabel">
+                            <property name="text">
+                                <string>Configuration de DICT Gestion</string>
+                            </property>
+                            <property name="styleSheet">
+                                <string>font-size: 18pt; font-weight: 600;</string>
+                            </property>
+                        </widget>
+                    </item>
+                </layout>
+            </item>
+            <item>
+                <widget class="QFrame" name="separator">
+                    <property name="frameShape">
+                        <enum>QFrame::HLine</enum>
+                    </property>
+                    <property name="frameShadow">
+                        <enum>QFrame::Sunken</enum>
+                    </property>
+                </widget>
+            </item>
+            <item>
+                <layout class="QHBoxLayout" name="contentLayout">
+                    <property name="spacing">
+                        <number>16</number>
+                    </property>
+                    <item>
+                        <widget class="QListWidget" name="navigationList">
+                            <property name="minimumWidth">
+                                <number>175</number>
+                            </property>
+                            <property name="maximumWidth">
+                                <number>210</number>
+                            </property>
+                            <item>
+                                <property name="text">
+                                    <string>À propos</string>
+                                </property>
+                            </item>
+                            <item>
+                                <property name="text">
+                                    <string>Récépissé</string>
+                                </property>
+                            </item>
+                            <item>
+                                <property name="text">
+                                    <string>Chemin</string>
+                                </property>
+                            </item>
+                            <item>
+                                <property name="text">
+                                    <string>Export des plans</string>
+                                </property>
+                            </item>
+                            <item>
+                                <property name="text">
+                                    <string>Réseaux</string>
+                                </property>
+                            </item>
+                        </widget>
+                    </item>
+                    <item>
+                        <widget class="QStackedWidget" name="pages">
+                            <property name="currentIndex">
+                                <number>0</number>
+                            </property>
+                            <widget class="QWidget" name="pageGeneral">
+                                <layout class="QVBoxLayout" name="generalLayout">
+                                    <item>
+                                        <widget class="QLabel" name="generalHeading">
+                                            <property name="text">
+                                                <string>À propos</string>
+                                            </property>
+                                            <property name="styleSheet">
+                                                <string>font-size: 14pt; font-weight: 600;</string>
+                                            </property>
+                                        </widget>
+                                    </item>
+                                    <item>
+                                        <widget class="QFrame" name="generalLine">
+                                            <property name="frameShape">
+                                                <enum>QFrame::HLine</enum>
+                                            </property>
+                                        </widget>
+                                    </item>
+                                </layout>
+                            </widget>
+
+                            <!-- PAGE COORDONNEES -->
+
+                            <widget class="QScrollArea" name="pageCoordonnees">
+                                <property name="widgetResizable"><bool>true</bool></property>
+                                <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+                                <property name="horizontalScrollBarPolicy"><enum>Qt::ScrollBarAlwaysOff</enum></property>
+                                <widget class="QWidget" name="recepisseContent">
+                                <layout class="QVBoxLayout" name="coordonneesLayout">
+                                    <item>
+                                        <widget class="QLabel" name="coordonneesHeading">
+                                            <property name="text">
+                                                <string>Récépissé</string>
+                                            </property>
+                                            <property name="styleSheet">
+                                                <string>font-size: 14pt; font-weight: 600;</string>
+                                            </property>
+                                        </widget>
+                                    </item>
+                                    <item>
+                                        <widget class="QLabel" name="coordonneesPlaceholder">
+                                            <property name="text">
+                                                <string>Informations utilisées pour préremplir le récépissé.</string>
+                                            </property>
+                                            <property name="wordWrap">
+                                                <bool>true</bool>
+                                            </property>
+                                        </widget>
+                                    </item>
+                                    <item>
+                                        <widget class="QGroupBox" name="exploitantGroup">
+                                            <property name="title">
+                                                <string>Exploitant</string>
+                                            </property>
+                                            <layout class="QVBoxLayout" name="exploitantForm">
+<property name="spacing"><number>14</number></property>
+<item><layout class="QVBoxLayout" name="exploitantFormField0Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="raisonSocialeLabel">
+                                                        <property name="text">
+                                                            <string>Raison sociale</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="raisonSocialeEdit"/>
+                                                </item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="exploitantFormField1Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="personneAContacterLabel">
+                                                        <property name="text">
+                                                            <string>Personne à contacter</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="personneAContacterEdit"/>
+                                                </item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="exploitantFormField2Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="adresseLabel">
+                                                        <property name="text">
+                                                            <string>Adresse</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="adresseEdit"/>
+                                                </item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="exploitantFormField3Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="lieuDitBpLabel">
+                                                        <property name="text">
+                                                            <string>Lieu-dit / BP</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="lieuDitBpEdit"/>
+                                                </item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="exploitantFormField4Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="codePostalLabel">
+                                                        <property name="text">
+                                                            <string>Code postal</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="codePostalEdit"/>
+                                                </item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="exploitantFormField5Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="communeLabel">
+                                                        <property name="text">
+                                                            <string>Commune</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="communeEdit"/>
+                                                </item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="exploitantFormField6Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="telephoneExpLabel">
+                                                        <property name="text">
+                                                            <string>Téléphone</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="telephoneExpEdit"/>
+                                                </item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="exploitantFormField7Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="faxLabel">
+                                                        <property name="text">
+                                                            <string>Fax</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="faxEdit"/>
+                                                </item>
+</layout></item>
+</layout>
+                                        </widget>
+                                    </item>
+                                    <item>
+                                        <widget class="QGroupBox" name="endommagementGroup">
+                                            <property name="title">
+                                                <string>Dommages aux ouvrages</string>
+                                            </property>
+                                            <layout class="QVBoxLayout" name="endommagementForm">
+<property name="spacing"><number>14</number></property>
+<item><layout class="QVBoxLayout" name="endommagementFormField0Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="telEndommagementLabel">
+                                                        <property name="text">
+                                                            <string>Téléphone</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="telEndommagementEdit"/>
+                                                </item>
+</layout></item>
+</layout>
+                                        </widget>
+                                    </item>
+                                    <item>
+                                        <widget class="QGroupBox" name="responsableGroup">
+                                            <property name="title">
+                                                <string>Responsable du dossier</string>
+                                            </property>
+                                            <layout class="QVBoxLayout" name="responsableForm">
+<property name="spacing"><number>14</number></property>
+<item><layout class="QVBoxLayout" name="responsableFormField0Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="respNomLabel">
+                                                        <property name="text">
+                                                            <string>Nom</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="respNomEdit"/>
+                                                </item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="responsableFormField1Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="respDesignationServiceLabel">
+                                                        <property name="text">
+                                                            <string>Désignation du service</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="respDesignationServiceEdit"/>
+                                                </item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="responsableFormField2Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="respTelLabel">
+                                                        <property name="text">
+                                                            <string>Téléphone</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="respTelEdit"/>
+                                                </item>
+</layout></item>
+</layout>
+                                        </widget>
+                                    </item>
+                                    <item>
+                                        <widget class="QGroupBox" name="signatureGroup">
+                                            <property name="title">
+                                                <string>Signature</string>
+                                            </property>
+                                            <layout class="QVBoxLayout" name="signatureForm">
+<property name="spacing"><number>14</number></property>
+<item><layout class="QVBoxLayout" name="signatureFormField0Layout">
+<property name="spacing"><number>3</number></property>
+<item>
+                                                    <widget class="QLabel" name="nomSignataireLabel">
+                                                        <property name="text">
+                                                            <string>Nom du signataire</string>
+                                                        </property>
+                                                    </widget>
+                                                </item>
+<item>
+                                                    <widget class="QLineEdit" name="nomSignataireEdit"/>
+                                                </item>
+</layout></item>
+</layout>
+                                        </widget>
+                                    </item>
+                                    <item>
+                                        <spacer name="coordonneesSpacer">
+                                            <property name="orientation">
+                                                <enum>Qt::Vertical</enum>
+                                            </property>
+                                            <property name="sizeHint" stdset="0">
+                                                <size>
+                                                    <width>20</width>
+                                                    <height>20</height>
+                                                </size>
+                                            </property>
+                                        </spacer>
+                                    </item>
+                                </layout>
+                            </widget>
+                            </widget>
+
+                            <!-- PAGE DOSSIERS -->
+
+                            <widget class="QScrollArea" name="pageDossiers">
+                                <property name="widgetResizable"><bool>true</bool></property>
+                                <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+                                <property name="horizontalScrollBarPolicy"><enum>Qt::ScrollBarAlwaysOff</enum></property>
+                                <widget class="QWidget" name="pathsContent">
+                                <layout class="QVBoxLayout" name="dossiersLayout">
+                                    <item>
+                                        <widget class="QLabel" name="dossiersHeading">
+                                            <property name="text">
+                                                <string>Chemin</string>
+                                            </property>
+                                            <property name="styleSheet">
+                                                <string>font-size: 14pt; font-weight: 600;</string>
+                                            </property>
+                                        </widget>
+                                    </item>
+                                    <item>
+                                        <widget class="QLabel" name="dossiersDescription">
+                                            <property name="text">
+                                                <string>Définissez les emplacements utilisés par le plugin</string>
+                                            </property>
+                                            <property name="wordWrap">
+                                                <bool>true</bool>
+                                            </property>
+                                        </widget>
+                                    </item>
+
+                                    <!-- Dossiers principaux -->
+                                    <item>
+                                        <widget class="QGroupBox" name="dossiersPrincipauxGroup">
+                                            <property name="title">
+                                                <string>Dossiers principaux</string>
+                                            </property>
+                                            <layout class="QVBoxLayout" name="dossiersPrincipauxForm"><property name="spacing"><number>14</number></property><item><layout class="QVBoxLayout" name="dossiersPrincipauxFormField0Layout"><property name="spacing"><number>3</number></property><item><widget class="QLabel" name="xmlImportLabel"><property name="text"><string>Importation des fichiers XML</string></property></widget></item><item><layout class="QHBoxLayout" name="xmlImportLayout"><item><widget class="QLineEdit" name="xmlImportDirEdit"><property name="placeholderText"><string>Chemin du dossier d'importation des fichiers
+                                                                        XML...
+                                                                    </string></property></widget></item><item><widget class="QPushButton" name="xmlImportBrowseButton"><property name="text"><string>...</string></property></widget></item></layout></item></layout></item><item><layout class="QVBoxLayout" name="dossiersPrincipauxFormField1Layout"><property name="spacing"><number>3</number></property><item><widget class="QLabel" name="exportDirLabel"><property name="text"><string>Dossier de sortie des exports</string></property></widget></item><item><layout class="QHBoxLayout" name="exportDirLayout"><item><widget class="QLineEdit" name="exportDirEdit"><property name="placeholderText"><string>Chemin du dossier de sortie des exports...
+                                                                    </string></property></widget></item><item><widget class="QPushButton" name="exportDirBrowseButton"><property name="text"><string>...</string></property></widget></item></layout></item></layout></item></layout>
+                                        </widget>
+                                    </item>
+
+                                    <!-- Ressources-->
+                                    <item>
+                                        <widget class="QGroupBox" name="ressourcesGroup">
+                                            <property name="title">
+                                                <string>Ressources</string>
+                                            </property>
+                                            <layout class="QVBoxLayout" name="ressourcesForm"><property name="spacing"><number>14</number></property><item><layout class="QVBoxLayout" name="ressourcesFormField0Layout"><property name="spacing"><number>3</number></property><item><widget class="QLabel" name="templatesDirLabel"><property name="text"><string>Gabarits</string></property></widget></item><item><layout class="QHBoxLayout" name="templatesDirLayout"><item><widget class="QLineEdit" name="templatesDirEdit"><property name="placeholderText"><string>Chemin du dossier des fichiers .qpt...
+                                                                    </string></property></widget></item><item><widget class="QPushButton" name="templatesBrowseButton"><property name="text"><string>...</string></property></widget></item></layout></item></layout></item><item><layout class="QVBoxLayout" name="ressourcesFormField1Layout"><property name="spacing"><number>3</number></property><item><widget class="QLabel" name="annexesDirLabel"><property name="text"><string>Dossier des annexes</string></property></widget></item><item><layout class="QHBoxLayout" name="annexesDirLayout"><item><widget class="QLineEdit" name="annexesDirEdit"><property name="placeholderText"><string>Chemin du dossier des annexes...</string></property></widget></item><item><widget class="QPushButton" name="annexesBrowseButton"><property name="text"><string>...</string></property></widget></item></layout></item></layout></item></layout>
+                                        </widget>
+                                    </item>
+
+                                    <item>
+                                        <spacer name="dossiersSpacer">
+                                            <property name="orientation">
+                                                <enum>Qt::Vertical</enum>
+                                            </property>
+                                            <property name="sizeHint" stdset="0">
+                                                <size>
+                                                    <width>20</width>
+                                                    <height>20</height>
+                                                </size>
+                                            </property>
+                                        </spacer>
+                                    </item>
+                                </layout>
+                            </widget>
+                            </widget>
+                            <widget class="QWidget" name="pagePlans">
+                                <layout class="QVBoxLayout" name="plansLayout">
+                                    <item>
+                                        <widget class="QLabel" name="plansHeading">
+                                            <property name="text">
+                                                <string>Export des plans</string>
+                                            </property>
+                                            <property name="styleSheet">
+                                                <string>font-size: 14pt; font-weight: 600;</string>
+                                            </property>
+                                        </widget>
+                                    </item>
+                                    <item>
+                                        <widget class="QLabel" name="plansPlaceholder">
+                                            <property name="text">
+                                                <string>Paramètres des modèles, échelles et folios.</string>
+                                            </property>
+                                            <property name="wordWrap">
+                                                <bool>true</bool>
+                                            </property>
+                                        </widget>
+                                    </item>
+                                    <item>
+                                        <spacer name="plansSpacer">
+                                            <property name="orientation">
+                                                <enum>Qt::Vertical</enum>
+                                            </property>
+                                            <property name="sizeHint" stdset="0">
+                                                <size>
+                                                    <width>20</width>
+                                                    <height>30</height>
+                                                </size>
+                                            </property>
+                                        </spacer>
+                                    </item>
+                                </layout>
+                            </widget>
+
+                            <widget class="QScrollArea" name="pageReseaux">
+                                <property name="widgetResizable"><bool>true</bool></property>
+                                <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+                                <property name="horizontalScrollBarPolicy"><enum>Qt::ScrollBarAlwaysOff</enum></property>
+                                <widget class="QWidget" name="networksContent">
+                                    <layout class="QVBoxLayout" name="reseauxLayout">
+                                        <property name="spacing"><number>12</number></property>
+                                        <item><widget class="QLabel" name="reseauxHeading">
+                                            <property name="text"><string>Configuration des réseaux</string></property>
+                                            <property name="styleSheet"><string>font-size: 14pt; font-weight: 600;</string></property>
+                                        </widget></item>
+                                        <item><widget class="QLabel" name="reseauxDescription">
+                                            <property name="text"><string>Dépliez un réseau pour consulter ses couches et en associer de nouvelles.</string></property>
+                                            <property name="wordWrap"><bool>true</bool></property>
+                                        </widget></item>
+                                        <item><widget class="QGroupBox" name="typesReseauxGroup">
+                                            <property name="title"><string>Réseaux configurés</string></property>
+                                            <layout class="QVBoxLayout" name="typesReseauxLayout">
+                                                <item><widget class="QLabel" name="reseauxEmptyLabel">
+                                                    <property name="text"><string>Aucun réseau configuré</string></property>
+                                                </widget></item>
+                                                <item><widget class="QWidget" name="reseauxRowsWidget">
+                                                    <layout class="QVBoxLayout" name="reseauxRowsLayout">
+                                                        <property name="spacing"><number>8</number></property>
+                                                        <property name="leftMargin"><number>0</number></property>
+                                                        <property name="topMargin"><number>0</number></property>
+                                                        <property name="rightMargin"><number>0</number></property>
+                                                        <property name="bottomMargin"><number>0</number></property>
+                                                    </layout>
+                                                </widget></item>
+                                                <item><widget class="QPushButton" name="showAddReseauButton">
+                                                    <property name="text"><string>+ Ajouter un réseau</string></property>
+                                                </widget></item>
+                                                <item><widget class="QWidget" name="networkAddForm">
+                                                    <layout class="QVBoxLayout" name="networkAddFormLayout">
+                                                        <property name="leftMargin"><number>0</number></property>
+                                                        <property name="rightMargin"><number>0</number></property>
+                                                        <item><widget class="QLabel" name="networkTypeLabel">
+                                                            <property name="text"><string>Type de réseau à ajouter</string></property>
+                                                            <property name="buddy"><cstring>typeReseauCombo</cstring></property>
+                                                        </widget></item>
+                                                        <item><layout class="QHBoxLayout" name="typeReseauAddLayout">
+                                                            <item><widget class="QComboBox" name="typeReseauCombo">
+                                                                <property name="sizeAdjustPolicy"><enum>QComboBox::AdjustToMinimumContentsLengthWithIcon</enum></property>
+                                                                <property name="minimumContentsLength"><number>16</number></property>
+                                                            </widget></item>
+                                                            <item><widget class="QPushButton" name="addReseauButton">
+                                                                <property name="text"><string>Ajouter</string></property>
+                                                            </widget></item>
+                                                            <item><widget class="QPushButton" name="cancelAddReseauButton">
+                                                                <property name="text"><string>Annuler</string></property>
+                                                            </widget></item>
+                                                        </layout></item>
+                                                    </layout>
+                                                </widget></item>
+                                            </layout>
+                                        </widget></item>
+                                        <item><spacer name="reseauxSpacer">
+                                            <property name="orientation"><enum>Qt::Vertical</enum></property>
+                                            <property name="sizeHint" stdset="0"><size><width>20</width><height>30</height></size></property>
+                                        </spacer></item>
+                                    </layout>
+                                </widget>
+                            </widget>
+                        </widget>
+                    </item>
+                </layout>
+            </item>
+            <item>
+                <widget class="QFrame" name="bottomSeparator">
+                    <property name="frameShape">
+                        <enum>QFrame::HLine</enum>
+                    </property>
+                </widget>
+            </item>
+            <item>
+                <layout class="QHBoxLayout" name="buttonsLayout">
+                    <item>
+                        <spacer name="buttonSpacer">
+                            <property name="orientation">
+                                <enum>Qt::Horizontal</enum>
+                            </property>
+                            <property name="sizeHint" stdset="0">
+                                <size>
+                                    <width>40</width>
+                                    <height>20</height>
+                                </size>
+                            </property>
+                        </spacer>
+                    </item>
+                    <item>
+                        <widget class="QPushButton" name="resetButton">
+                            <property name="text">
+                                <string>Réinitialiser</string>
+                            </property>
+                        </widget>
+                    </item>
+                    <item>
+                        <widget class="QPushButton" name="cancelButton">
+                            <property name="text">
+                                <string>Annuler</string>
+                            </property>
+                        </widget>
+                    </item>
+                    <item>
+                        <widget class="QPushButton" name="applyButton">
+                            <property name="text">
+                                <string>Appliquer</string>
+                            </property>
+                        </widget>
+                    </item>
+                    <item>
+                        <widget class="QPushButton" name="saveButton">
+                            <property name="text">
+                                <string>Enregistrer</string>
+                            </property>
+                            <property name="default">
+                                <bool>true</bool>
+                            </property>
+                        </widget>
+                    </item>
+                </layout>
+            </item>
+        </layout>
+    </widget>
+    <resources/>
+    <connections/>
+</ui>

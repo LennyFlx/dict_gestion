@@ -1,0 +1,34 @@
+[general]
+
+name=DICT Gestion
+
+icon=resources/images/icon.png
+
+description=Gestion et traitement des déclarations DT/DICT dans QGIS.
+
+about=DICT Gestion est un plugin libre et open source développé par la Régie des Eaux DLVAgglo à destination des exploitants de réseaux.
+    Il centralise et simplifie le traitement des déclarations DT, DICT et DT-DICT conjointes, depuis leur réception jusqu'à l'envoi du dossier de réponse.
+    Le plugin intègre notamment l'analyse cartographique, la production de folios, la préparation des récépissés, l'export au format StaR-DT, la sauvegarde des déclarations et l'envoi par mail.
+    Initialement inspiré du plugin DT/DICT d'Oslandia.
+
+version=0.9.0
+
+qgisMinimumVersion=3.44
+qgisMaximumVersion=4.99
+
+author=Lenny Felix - Régie des Eaux DLVAgglo
+email=lenny04100@gmail.com
+
+homepage=https://lennyflx.github.io/dict_gestion_docs/
+repository=https://github.com/LennyFlx/dict_gestion
+tracker=https://github.com/LennyFlx/dict_gestion/issues
+
+tags=dt, dict, dt-dict, réseaux, travaux, déclaration, récépissé, folios, star-dt, eau potable, assainissement
+
+category=Vector
+
+experimental=False
+deprecated=False
+
+changelog=0.9.0
+    - Première publication officielle de DICT Gestion.

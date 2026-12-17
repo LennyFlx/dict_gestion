@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MailDialog</class>
+ <widget class="QDialog" name="MailDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>700</width>
+    <height>450</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Écrire un mail</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+ <layout class="QHBoxLayout" name="toLayout">
+  <item>
+   <widget class="QLabel" name="toLabel">
+    <property name="text">
+     <string>À :</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignVCenter|Qt::AlignRight</set>
+    </property>
+    <property name="buddy">
+     <cstring>toLineEdit</cstring>
+    </property>
+   </widget>
+  </item>
+  <item>
+   <widget class="QLineEdit" name="toLineEdit">
+    <property name="placeholderText">
+     <string>Destinataire</string>
+    </property>
+   </widget>
+  </item>
+ </layout>
+</item>
+      <item>
+ <layout class="QHBoxLayout" name="subjectLayout">
+  <item>
+   <widget class="QLabel" name="subjectLabel">
+    <property name="text">
+     <string>Objet :</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignVCenter|Qt::AlignRight</set>
+    </property>
+    <property name="buddy">
+     <cstring>subjectLineEdit</cstring>
+    </property>
+   </widget>
+  </item>
+  <item>
+   <widget class="QLineEdit" name="subjectLineEdit">
+    <property name="placeholderText">
+     <string>Objet</string>
+    </property>
+   </widget>
+  </item>
+ </layout>
+</item>
+  <item>
+   <widget class="QComboBox" name="templateComboBox">
+    <property name="minimumWidth">
+     <number>180</number>
+    </property>
+    <property name="toolTip">
+     <string>Choisir le modèle de mail</string>
+    </property>
+    <item>
+     <property name="text">
+      <string>Relance PJ</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Relance lien</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Modèle PJ</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Modèle lien</string>
+     </property>
+    </item>
+   </widget>
+  </item>
+   <item>
+    <widget class="QTextEdit" name="bodyTextEdit">
+     <property name="placeholderText">
+      <string>Votre message...</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+     <widget class="QGroupBox" name="attachmentsGroupBox">
+      <property name="title">
+       <string>Pièces jointes</string>
+      </property>
+      <layout class="QVBoxLayout" name="attachmentsLayout">
+       <item>
+        <widget class="QLabel" name="attachmentsInfoLabel">
+         <property name="text">
+          <string>Aucune pièce jointe</string>
+         </property>
+         <property name="wordWrap">
+          <bool>true</bool>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignLeft|Qt::AlignTop</set>
+         </property>
+        </widget>
+       </item>
+       <item>
+    <widget class="QLabel" name="cloudLinkLabel">
+     <property name="text">
+      <string>Collez ici le lien de partage (WeTransfer, Dropbox, etc...) :</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+ <layout class="QHBoxLayout" name="cloudLinkLayout">
+  <item>
+   <widget class="QPushButton" name="pasteButton">
+    <property name="text">
+     <string>Coller</string>
+    </property>
+    <property name="toolTip">
+     <string>Coller depuis le presse-papiers</string>
+    </property>
+   </widget>
+  </item>
+  <item>
+   <widget class="QLineEdit" name="cloudLinkLineEdit">
+    <property name="placeholderText">
+     <string>https://</string>
+    </property>
+    <property name="minimumWidth">
+     <number>200</number>
+    </property>
+   </widget>
+  </item>
+ </layout>
+</item>
+       <item>
+        <widget class="QTableWidget" name="attachmentsTableWidget">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="minimumHeight">
+          <number>120</number>
+         </property>
+         <column>
+          <property name="text">
+           <string>Nom du fichier</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Taille</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+ <property name="spacing">
+  <number>10</number>
+ </property>
+ <property name="leftMargin">
+  <number>10</number>
+ </property>
+ <property name="rightMargin">
+  <number>10</number>
+ </property>
+ <property name="topMargin">
+  <number>10</number>
+ </property>
+ <property name="bottomMargin">
+  <number>10</number>
+ </property>
+ <item>
+  <widget class="QPushButton" name="cancelButton">
+   <property name="text">
+    <string>Annuler</string>
+   </property>
+  </widget>
+ </item>
+ <item>
+  <spacer name="horizontalSpacer">
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+   <property name="sizeHint" stdset="0">
+    <size>
+     <width>40</width>
+     <height>20</height>
+    </size>
+   </property>
+  </spacer>
+ </item>
+ <item>
+  <widget class="QPushButton" name="sendButton">
+   <property name="text">
+    <string>Envoyer</string>
+   </property>
+  </widget>
+ </item>
+</layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

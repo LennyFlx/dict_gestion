@@ -1,0 +1,508 @@
+QDialog {
+    background-color: #f5f6f8;
+    color: #202124;
+    font-family: "Segoe UI";
+    font-size: 10pt;
+}
+
+QLabel#titleLabel {
+    font-size: 18pt;
+    font-weight: 600;
+    color: #202124;
+}
+
+QLabel {
+    color: #343a40;
+}
+
+QListWidget#navigationList {
+    background-color: #ffffff;
+    border: 1px solid #d9dee5;
+    border-radius: 6px;
+    padding: 5px;
+    outline: none;
+}
+
+QListWidget#navigationList::item {
+    padding: 10px 12px;
+    border-radius: 4px;
+    margin: 2px;
+}
+
+QListWidget#navigationList::item:selected {
+    background-color: #e4edf8;
+    color: #185abc;
+    font-weight: 600;
+}
+
+QListWidget#navigationList::item:hover {
+    background-color: #f0f3f7;
+}
+
+QStackedWidget {
+    background-color: #ffffff;
+    border: 1px solid #d9dee5;
+    border-radius: 6px;
+}
+
+QPushButton {
+    background-color: #ffffff;
+    border: 1px solid #cbd2da;
+    border-radius: 5px;
+    padding: 7px 15px;
+    min-width: 85px;
+}
+
+QPushButton:hover {
+    background-color: #f0f3f7;
+}
+
+QPushButton:pressed {
+    background-color: #e2e7ed;
+}
+
+QPushButton#saveButton {
+    background-color: #2474c6;
+    color: #ffffff;
+    border: 1px solid #2474c6;
+    font-weight: 600;
+}
+
+QPushButton#saveButton:hover {
+    background-color: #1b61a8;
+}
+
+QComboBox, QSpinBox {
+    background-color: #ffffff;
+    border: 1px solid #cbd2da;
+    border-radius: 4px;
+    padding: 6px 8px;
+    min-height: 22px;
+}
+
+QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #cbd2da;
+    border-radius: 4px;
+    padding: 6px 6px;
+    min-height: 18px;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus {
+    border: 1px solid #2474c6;
+}
+
+QFrame#separator, QFrame#bottomSeparator {
+    color: #d9dee5;
+}
+
+QComboBox {
+    padding-right: 42px;
+}
+
+QComboBox::down-arrow {
+    image: url("@ICONS_DIR@/arrow_drop_down.svg");
+    width: 24px;
+    height: 24px;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 34px;
+    border-left: 1px solid #cfd8dc;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+    background-color: #f5f7f8;
+}
+
+QComboBox::drop-down:hover {
+    background-color: #e2e8f0;
+}
+
+QComboBox {
+    combobox-popup: 0;
+}
+
+/* La popup */
+QComboBox QAbstractItemView {
+    background-color: #ffffff;
+    color: #263238;
+    border: 1px solid #b0bec5;
+    outline: none;
+
+    selection-background-color: #1976d2;
+    selection-color: #ffffff;
+}
+
+/* Chaque ligne */
+QComboBox QAbstractItemView::item {
+    background-color: #ffffff;
+    color: #263238;
+    min-height: 20px;
+    padding: 8px 8px;
+    border: none;
+}
+
+/* Survol */
+QComboBox QAbstractItemView::item:hover {
+    background-color: #e3f2fd;
+    color: #263238;
+}
+
+/* Élément sélectionné */
+QComboBox QAbstractItemView::item:selected {
+    background-color: #1976d2;
+    color: #ffffff;
+}
+
+QWidget#couchesRowsWidget {
+    padding: 10px;
+    background-color: white;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+}
+
+/* La page Email conserve le fond blanc des autres pages de configuration. */
+QScrollArea#mailConfigPage,
+QWidget#mailConfigViewport,
+QWidget#mailConfigContent {
+    background-color: #ffffff;
+    border: none;
+}
+
+QLabel#mailHeading {
+    font-size: 14pt;
+    font-weight: 600;
+}
+
+QWidget#mailConfigContent QGroupBox,
+QWidget#mailConfigContent QLabel {
+    background-color: transparent;
+}
+
+QWidget#mailConfigContent QPlainTextEdit {
+    background-color: #ffffff;
+    color: #202124;
+    border: 1px solid #cbd2da;
+    border-radius: 4px;
+    padding: 6px;
+}
+
+QWidget#mailConfigContent QPlainTextEdit:focus {
+    border: 1px solid #2474c6;
+}
+/* Formulaire du récépissé : fond assorti aux autres pages. */
+QScrollArea#pageCoordonnees,
+QWidget#recepisseContent {
+    background-color: #ffffff;
+    border: none;
+}
+QScrollArea#pageDossiers,
+QWidget#pathsContent {
+    background-color: #ffffff;
+    border: none;
+}
+
+QWidget#pathsContent QPushButton,
+QPushButton#styleBrowseButton {
+    min-width: 28px;
+    max-width: 28px;
+    min-height: 24px;
+    max_height: 24px;
+    padding: 3px 0;
+}
+
+/* Réseaux : lignes dépliables et contenu défilant. */
+QScrollArea#pageReseaux, QWidget#networksContent {
+    background-color: #ffffff;
+    border: none;
+}
+
+QWidget#networkRow,
+QWidget#mailTemplateRow {
+    background-color: #eef1f4;
+    border: 1px solid #cbd3dc;
+    border-radius: 5px;
+}
+
+QWidget#networkRow QLabel,
+QWidget#mailTemplateRow QLabel {
+    background-color: transparent;
+}
+
+QWidget#networkRow QToolButton,
+QWidget#mailTemplateRow QToolButton {
+    border: none;
+    background-color: transparent;
+    padding: 6px 4px;
+    font-weight: 600;
+    text-align: left;
+}
+
+QWidget#networkRow QToolButton:hover,
+QWidget#mailTemplateRow QToolButton:hover {
+    background-color: #dfe5ec;
+    border-radius: 4px;
+}
+
+QFrame#networkLayerSeparator {
+    border: none;
+    background-color: #bdbdbd;
+}
+
+QLabel#networkLayerInfo {
+    font-style: italic;
+    font-size: 8pt;
+    color: #666666;
+}
+QPushButton#deleteNetworkButton {
+    min-width: 28px;
+    max-width: 28px;
+    min-height: 28px;
+    max-height: 28px;
+    padding: 0;
+}
+/* ==================================================
+   StaR-DT — Tableau de configuration du mapping
+   ================================================== */
+
+QTableWidget#stardtMappingTable {
+    background-color: #ffffff;
+    alternate-background-color: #f5f7fa;
+    color: #343a40;
+
+    border: 1px solid #d9dee5;
+    border-radius: 6px;
+
+    outline: none;
+    font-size: 10pt;
+}
+
+
+/* En-têtes */
+
+QTableWidget#stardtMappingTable QHeaderView {
+    background-color: #e9edf2;
+    border: none;
+}
+
+QTableWidget#stardtMappingTable QHeaderView::section {
+    background-color: #e9edf2;
+    color: #475569;
+
+    border: none;
+    border-bottom: 1px solid #d9dee5;
+
+    padding: 6px 8px;
+    font-weight: 600;
+}
+
+
+/* Cellules */
+
+QTableWidget#stardtMappingTable::item {
+    padding: 0 8px;
+}
+
+QTableWidget#stardtMappingTable::item:hover {
+    background-color: #edf3fa;
+}
+
+QTableWidget#stardtMappingTable
+QWidget#stardtCellContainer {
+    background-color: transparent;
+}
+
+QTableWidget#stardtMappingTable QLabel {
+    background-color: transparent;
+}
+
+
+/* Listes déroulantes */
+
+QTableWidget#stardtMappingTable QComboBox {
+    background-color: #ffffff;
+    color: #343a40;
+
+    border: 1px solid #cbd2da;
+    border-radius: 4px;
+
+    padding: 0 28px 0 8px;
+    min-height: 0px;
+}
+
+QTableWidget#stardtMappingTable QComboBox:hover {
+    border-color: #94a3b8;
+}
+
+QTableWidget#stardtMappingTable QComboBox:focus {
+    border-color: #2474c6;
+}
+
+QTableWidget#stardtMappingTable QComboBox:disabled {
+    background-color: #eef1f4;
+    color: #94a3b8;
+    border-color: #e2e8f0;
+}
+
+QTableWidget#stardtMappingTable QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+
+    width: 26px;
+
+    border: none;
+    background-color: transparent;
+}
+
+QTableWidget#stardtMappingTable QComboBox::down-arrow {
+    width: 18px;
+    height: 18px;
+}
+
+
+/* Champs de saisie */
+
+QTableWidget#stardtMappingTable QLineEdit {
+    background-color: #ffffff;
+    color: #343a40;
+
+    border: 1px solid #cbd2da;
+    border-radius: 4px;
+
+    padding: 0 8px;
+    min-height: 0px;
+}
+
+QTableWidget#stardtMappingTable QLineEdit:focus {
+    border-color: #2474c6;
+}
+
+
+/* Boutons de correspondance */
+
+QTableWidget#stardtMappingTable QPushButton {
+    background-color: #ffffff;
+    color: #2474c6;
+
+    border: 1px solid #2474c6;
+    border-radius: 4px;
+
+    padding: 0 8px;
+    min-width: 0px;
+
+    font-weight: 500;
+}
+
+QTableWidget#stardtMappingTable QPushButton:hover {
+    background-color: #eaf2fb;
+    border-color: #195da3;
+    color: #195da3;
+}
+
+QTableWidget#stardtMappingTable QPushButton:pressed {
+    background-color: #dce9f8;
+}
+
+QTableWidget#stardtMappingTable QPushButton:disabled {
+    background-color: #f0f2f5;
+    color: #94a3b8;
+    border-color: #e2e8f0;
+}
+
+/* ==================================================
+   StaR-DT — Tableau des correspondances
+   ================================================== */
+
+QTableWidget#stardtValuesTable {
+    background-color: #ffffff;
+    alternate-background-color: #f5f7fa;
+    color: #343a40;
+
+    border: 1px solid #d9dee5;
+    border-radius: 6px;
+
+    outline: none;
+    font-size: 10pt;
+
+    selection-background-color: #dce9f8;
+    selection-color: #343a40;
+}
+
+
+/* En-têtes */
+
+QTableWidget#stardtValuesTable QHeaderView {
+    background-color: #e9edf2;
+    border: none;
+}
+
+QTableWidget#stardtValuesTable QHeaderView::section {
+    background-color: #e9edf2;
+    color: #475569;
+
+    border: none;
+    border-bottom: 1px solid #d9dee5;
+
+    padding: 6px 8px;
+    font-weight: 600;
+}
+
+
+/* Cellules */
+
+QTableWidget#stardtValuesTable::item {
+    padding: 0 8px;
+}
+
+QTableWidget#stardtValuesTable::item:hover {
+    background-color: #edf3fa;
+}
+
+QTableWidget#stardtValuesTable::item:selected {
+    background-color: #dce9f8;
+    color: #343a40;
+}
+
+QTableWidget#stardtValuesTable
+QWidget#stardtValueCellContainer {
+    background-color: transparent;
+}
+
+
+/* Listes déroulantes */
+
+QTableWidget#stardtValuesTable QComboBox {
+    background-color: #ffffff;
+    color: #343a40;
+
+    border: 1px solid #cbd2da;
+    border-radius: 4px;
+
+    padding: 0 28px 0 8px;
+    min-height: 0px;
+}
+
+QTableWidget#stardtValuesTable QComboBox:hover {
+    border-color: #94a3b8;
+}
+
+QTableWidget#stardtValuesTable QComboBox:focus {
+    border-color: #2474c6;
+}
+
+QTableWidget#stardtValuesTable QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+
+    width: 26px;
+
+    border: none;
+    background-color: transparent;
+}
+
+QTableWidget#stardtValuesTable QComboBox::down-arrow {
+    width: 18px;
+    height: 18px;
+}

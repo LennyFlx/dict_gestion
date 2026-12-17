@@ -1,0 +1,63 @@
+
+# DICT Gestion - Git ignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels et variables locales
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Environnements de développement
+.idea/
+*.iml
+.vscode/
+
+# Tests, couverture et analyse du code
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Distribution et packaging
+/build/
+/dist/
+*.egg-info/
+/*.zip
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+*.bak
+*.swp
+
+# QGIS - sauvegardes et fichiers auxiliaires locaux
+*.qgs~
+*.qgz~
+*.qgd-journal
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Configuration locale du plugin
+# Ajouter ici les chemins exacts des configurations privées,
+# données de test réelles et dossiers de réponse locaux.
+
+.cache/

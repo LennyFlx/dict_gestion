@@ -1,0 +1,16 @@
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+force-exclude = true
+fix = false
+extend-exclude = [
+    "vendor",
+    "pypdf",
+]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+extend-select = ["B", "UP", "SIM", "C4", "RUF012"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["dict_gestion"]

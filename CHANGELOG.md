@@ -1,0 +1,24 @@
+# Changelog
+
+Toutes les modifications notables de DICT Gestion sont documentées dans ce fichier.
+
+Le format s'inspire de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le projet suit le [versionnement sémantique](https://semver.org/lang/fr/).
+
+## [Non publié]
+
+## [0.9.0]
+
+Première publication officielle de DICT Gestion, développé par la Régie des Eaux DLVAgglo.
+
+### Ajouté
+
+- Chargement et traitement des déclarations DT, DICT, ATU et DT-DICT conjointes.
+- Analyse cartographique des déclarations et des réseaux concernés.
+- Préparation et export des folios.
+- Préparation du récépissé de réponse.
+- Export optionnel des données de réseau au format StaR-DT (*Bêta*).
+- Finalisation des dossiers de réponse et envoi par mail.
+- Sauvegarde des déclarations dans une couche de suivi.
+- Journal de traitement et statistiques quotidiennes et mensuelles.
+- Configuration du plugin adaptée à l'environnement de travail de chaque exploitant.
+- Documentation utilisateur dédiée et mise à disposition de ressources.
