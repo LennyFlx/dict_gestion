@@ -14,16 +14,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - name: Build plugin ZIP
         id: build
         run: python3 scripts/package_plugin.py
+
       - name: Upload ZIP
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
-          name: dict_gestion_${{ steps.build.outputs.version }}
           path: ${{ steps.build.outputs.archive }}
+          archive: false
           if-no-files-found: error
           retention-days: 14
+
     outputs:
       version: ${{ steps.build.outputs.version }}
 
@@ -33,11 +36,14 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
-          name: dict_gestion_${{ needs.package.outputs.version }}
+          name: dict_gestion_${{ needs.package.outputs.version }}.zip
           path: dist
+          skip-decompress: true
+
       - name: Create draft release
         env:
           GH_TOKEN: ${{ github.token }}
