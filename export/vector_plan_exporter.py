@@ -132,7 +132,7 @@ def _write_shp_zip(path, layers, project):
         result, error, *_ = QgsVectorFileWriter.writeAsVectorFormatV3(
             layer, str(destination), project.transformContext(), options
         )
-        if result != QgsVectorFileWriter.NoError:
+        if result != QgsVectorFileWriter.WriterError.NoError:
             raise RuntimeError(f"Échec de l'export SHP pour {layer.name()} : {error}")
         if any(
             not destination.with_suffix(ext).is_file() for ext in (".shp", ".shx", ".dbf", ".prj")

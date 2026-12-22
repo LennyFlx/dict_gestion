@@ -15,7 +15,6 @@ from qgis.core import (
     QgsProject,
     QgsVectorLayer,
     QgsVectorLayerUtils,
-    QgsWkbTypes,
 )
 from qgis.PyQt.QtCore import QDate
 
@@ -202,7 +201,7 @@ class DossierLayerService:
                 "du projet, pour valider uniquement cette couche."
             )
 
-        if layer.wkbType() != QgsWkbTypes.MultiPolygon:
+        if layer.wkbType() != Qgis.WkbType.MultiPolygon:
             raise ValueError("La couche des dossiers doit être de type MultiPolygon 2D.")
 
         if layer.crs() != QgsCoordinateReferenceSystem("EPSG:2154"):
@@ -270,7 +269,7 @@ class DossierLayerService:
         if not geometry.convertToMultiType():
             raise ValueError("Impossible de convertir l'emprise en MultiPolygon.")
 
-        if geometry.wkbType() != QgsWkbTypes.MultiPolygon or not geometry.isGeosValid():
+        if geometry.wkbType() != Qgis.WkbType.MultiPolygon or not geometry.isGeosValid():
             raise ValueError("L'emprise doit être un MultiPolygon 2D valide.")
 
         return geometry

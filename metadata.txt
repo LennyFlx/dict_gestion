@@ -12,7 +12,7 @@ about=DICT Gestion est un plugin libre et open source développé par la Régie 
     Dépendances Python : lxml et shapely. La bibliothèque pypdf est intégrée au plugin.
     Initialement inspiré du plugin DT/DICT d'Oslandia.
 
-version=0.9.1
+version=0.9.2
 
 qgisMinimumVersion=3.44
 qgisMaximumVersion=4.99
@@ -31,5 +31,6 @@ category=Vector
 experimental=False
 deprecated=False
 
-changelog=0.9.1
-    - Mise en conformité des métadonnées pour la publication sur le dépôt officiel des extensions QGIS.
+changelog=0.9.2
+    - Amélioration de la compatibilité avec Qt6 et QGIS 4.
+    - Correction des faux positifs de sécurité liés au catalogue StaR-DT.

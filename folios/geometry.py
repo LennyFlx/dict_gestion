@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import processing
 from qgis.core import (
-    QgsFeatureRequest,
+    Qgis,
     QgsProcessingException,
     QgsProcessingFeatureSourceDefinition,
     QgsVectorLayer,
@@ -75,8 +75,8 @@ def extract_by_location(
             input_layer.source(),
             selectedFeaturesOnly=False,
             featureLimit=-1,
-            flags=(QgsProcessingFeatureSourceDefinition.FlagOverrideDefaultGeometryCheck),
-            geometryCheck=QgsFeatureRequest.GeometrySkipInvalid,
+            flags=Qgis.ProcessingFeatureSourceDefinitionFlag.OverrideDefaultGeometryCheck,
+            geometryCheck=Qgis.InvalidGeometryCheck.SkipInvalid,
         )
 
         return processing.run(

@@ -4,6 +4,14 @@ Toutes les modifications notables de DICT Gestion sont documentées dans ce fich
 
 Le format s'inspire de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le projet suit le [versionnement sémantique](https://semver.org/lang/fr/).
 
+## [0.9.2] - 2026-12-22
+
+### Corrigé
+
+- Mise à jour des énumérations PyQGIS pour assurer la compatibilité avec Qt6 et QGIS 4.
+- Réorganisation des métadonnées de provenance du catalogue StaR-DT afin d'éliminer les faux positifs lors de l'analyse
+de sécurité du dépôt officiel QGIS.
+
 ## [0.9.1] - 2026-12-22
 
 ### Modifié
