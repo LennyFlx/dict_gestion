@@ -8,7 +8,7 @@
 
 De la réception d'une déclaration à l'envoi du dossier de réponse, directement dans QGIS.
 
-![Version](https://img.shields.io/badge/version-0.9.0-blue)
+![Version](https://img.shields.io/github/v/release/LennyFlx/dict_gestion)
 ![QGIS](https://img.shields.io/badge/QGIS-589632?logo=qgis&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 [![Documentation](https://img.shields.io/badge/documentation-en_ligne-0078D4?logo=readthedocs&logoColor=white)](https://lennyflx.github.io/dict_gestion_docs/)

@@ -4,9 +4,15 @@ Toutes les modifications notables de DICT Gestion sont documentées dans ce fich
 
 Le format s'inspire de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le projet suit le [versionnement sémantique](https://semver.org/lang/fr/).
 
-## [Non publié]
+## [0.9.1] - 2026-12-22
 
-## [0.9.0]
+### Modifié
+
+- Ajout d'une description en anglais.
+- Précision du périmètre d'utilisation du plugin.
+- Déclaration des dépendances Python dans les métadonnées.
+
+## [0.9.0] - 2026-12-22
 
 Première publication officielle de DICT Gestion, développé par la Régie des Eaux DLVAgglo.
 
