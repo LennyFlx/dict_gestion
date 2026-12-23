@@ -10,8 +10,8 @@ class PlanConfigService:
     """Gabarits et échelle utilisés pour les nouveaux dossiers."""
 
     DEFAULTS: ClassVar[dict[str, str]] = {
-        "layout": "DICT-A4",
-        "overview": "TA-DICT-A4",
+        "layout": "DICT-A4-demo",
+        "overview": "DICT-ENSEMBLE-A4-demo",
         "scale": "200",
     }
     SCALES = (200, 500, 1000)
